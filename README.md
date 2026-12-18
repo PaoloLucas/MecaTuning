@@ -1,6 +1,6 @@
 # MecaTuning & Diagnostics O.Ü.
 
-Web oficial de **MecaTuning & Diagnostics O.Ü.** (publicada en [https://paololucas.github.io/MecaTuning/](https://paololucas.github.io/MecaTuning/)), alineada con el Plan de Viabilidad Empresarial de la asignatura **Organización y Dirección de Empresas (ODE — EUPLA, Universidad de Zaragoza)**.
+Web oficial de **MecaTuning & Diagnostics O.Ü.** (publicada en [https://paololucas.github.io/MecaTuning/](https://paololucas.github.io/MecaTuning/)), con configurador interactivo 3D, catálogo comercial, carrito con descuentos de pack/B2B e información técnica del ecosistema **MecaNode + MecaCloud**.
 
 ## Estructura del proyecto (GitHub Pages)
 - `index.html`: aplicación web SPA con visor 3D interactivo (Three.js), configurador de vehículos, catálogo y packs, calculadora de carrito (B2C y B2B), sección de filosofía/laboratorio CEEI Aragón y contacto.
