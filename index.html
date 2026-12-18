@@ -16,7 +16,7 @@
     <meta property="og:image" content="https://i.imgur.com/ci4xiEP.png">
 
     <!-- Preload de imagen Hero para mejorar LCP -->
-    <link rel="preload" as="image" href="https://images.unsplash.com/photo-1555215695-3004980ad54e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80">
+    <link rel="preload" as="image" href="assets/mecanode_hero.jpg">
 
     <!-- Schema.org JSON-LD: Productos y FAQs -->
     <script type="application/ld+json">
@@ -25,26 +25,27 @@
       "@graph": [
         {
           "@type": "Organization",
-          "name": "MecaTuning & Diagnostics OÜ",
+          "name": "MecaTuning & Diagnostics O.Ü.",
           "url": "https://paololucas.github.io/MecaTuning/",
           "logo": "https://i.imgur.com/ci4xiEP.png",
           "vatID": "EE102986358",
           "contactPoint": {
             "@type": "ContactPoint",
-            "email": "ceo@mecatuning.com",
+            "email": "982462@unizar.es",
+            "telephone": "+34642624557",
             "contactType": "technical support",
             "areaServed": "EU"
           }
         },
         {
           "@type": "Product",
-          "name": "Pack Lanzamiento MecaSport Stage 1 + MecaNode OBD",
+          "name": "Pack MecaSport Stage 1 + MecaNode OBD",
           "description": "Sistema de reprogramación ECU Flash-at-Home con interfaz Bluetooth 5.2 BLE, memoria flash Rescue ROM 16 MB Anti-Brick y mapa Stage 1 calibrado en menos de 120 min.",
           "brand": { "@type": "Brand", "name": "MecaTuning" },
           "offers": {
             "@type": "Offer",
             "priceCurrency": "EUR",
-            "price": "249.00",
+            "price": "279.00",
             "availability": "https://schema.org/InStock",
             "shippingDetails": {
               "@type": "OfferShippingDetails",
@@ -354,8 +355,8 @@
             background:
                 radial-gradient(50% 45% at 50% 38%, rgba(10, 132, 255, 0.16) 0%, transparent 70%),
                 radial-gradient(45% 40% at 75% 58%, rgba(211, 26, 56, 0.14) 0%, transparent 70%),
-                linear-gradient(to bottom, rgba(8, 9, 13, 0.52) 0%, rgba(8, 9, 13, 0.72) 58%, #08090d 100%),
-                url('https://images.unsplash.com/photo-1555215695-3004980ad54e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover;
+                linear-gradient(to bottom, rgba(8, 9, 13, 0.56) 0%, rgba(8, 9, 13, 0.76) 58%, #08090d 100%),
+                url('assets/mecanode_hero.jpg') center/cover;
             filter: grayscale(18%) contrast(116%); opacity: 0.9; z-index: -2;
             animation: heroZoom 25s linear infinite alternate;
             transform-origin: center center;
@@ -1314,7 +1315,25 @@
             .trust-item { font-size: 0.58rem; }
             .cart-container { padding: 2.2rem 1.35rem; }
             .contact-info, .contact-form, .about-image-container { padding: 2.2rem 1.35rem; }
+            .validation-grid, .b2b-grid { grid-template-columns: 1fr !important; }
+            .b2b-toggle-bar { flex-direction: column; align-items: flex-start !important; gap: 0.75rem; }
         }
+        /* Validation & B2B Blocks */
+        .validation-grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 2rem; align-items: center; background: var(--bg-card); border: var(--glass-border); border-radius: 16px; padding: 2.2rem; box-shadow: var(--glass-highlight), var(--soft-shadow); }
+        .validation-media img { width: 100%; border-radius: 12px; display: block; object-fit: cover; max-height: 310px; border: 1px solid rgba(255,255,255,0.08); }
+        .validation-pillars { display: grid; gap: 1rem; margin-top: 1.2rem; }
+        .validation-pillar { background: rgba(255,255,255,0.025); border: 1px solid rgba(255,255,255,0.06); border-radius: 10px; padding: 0.95rem 1.15rem; }
+        .validation-pillar strong { display: block; font-size: 0.92rem; color: #fff; margin-bottom: 0.25rem; }
+        .validation-pillar span { font-size: 0.86rem; color: var(--text-muted); line-height: 1.5; display: block; }
+        .b2b-section-card { margin-top: 3.5rem; background: var(--bg-card); border: var(--glass-border); border-radius: 16px; padding: 2.2rem; box-shadow: var(--glass-highlight), var(--soft-shadow); }
+        .b2b-grid { display: grid; grid-template-columns: 1fr 1.15fr; gap: 2rem; align-items: center; }
+        .b2b-table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+        .b2b-table th { text-align: left; padding: 0.65rem 0.75rem; border-bottom: 1px solid rgba(255,255,255,0.12); color: var(--accent-blue); font-family: var(--font-mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; }
+        .b2b-table td { padding: 0.65rem 0.75rem; border-bottom: 1px solid rgba(255,255,255,0.05); color: var(--text-main); font-variant-numeric: tabular-nums; }
+        .b2b-table th.num, .b2b-table td.num { text-align: right; }
+        .b2b-toggle-bar { display: flex; justify-content: space-between; align-items: center; gap: 1rem; background: rgba(10, 132, 255, 0.08); border: 1px solid rgba(10, 132, 255, 0.25); border-radius: 10px; padding: 0.95rem 1.2rem; margin-bottom: 1.4rem; text-align: left; }
+        .about-hw-media { margin-top: 1.1rem; border-radius: 10px; overflow: hidden; border: 1px solid rgba(255,255,255,0.08); }
+        .about-hw-media img { width: 100%; max-height: 185px; object-fit: cover; display: block; }
         @media (prefers-reduced-motion: reduce) {
             .hero::before, .loader-logo-img, .dyno-live-dot.running { animation: none !important; }
             .reveal { transition: none !important; opacity: 1 !important; transform: none !important; }
@@ -1479,14 +1498,14 @@
                 <div class="marketing-boxes reveal">
                     <div class="marketing-box roi-box">
                         <div>
-                            <span class="bento-kpi-tag"><i data-lucide="trending-down" style="width:13px;height:13px;" aria-hidden="true"></i> ROI &lt; 6M // STOICHIOMETRIC</span>
+                            <span class="bento-kpi-tag"><i data-lucide="trending-down" style="width:13px;height:13px;" aria-hidden="true"></i> ROI 5–8M // MECA-ECO</span>
                             <h3><i class="fas fa-leaf" aria-hidden="true"></i> <strong data-i18n="roi_title">Inversión Inteligente</strong></h3>
-                            <p data-i18n="roi_desc">Con el mapa <strong>MecaEco</strong>, reduces el consumo entre un <strong>12% y 15%</strong> (1,0 – 1,5 l/100 km). Con ~350€ de ahorro anual, el Pack Eco (199€) se amortiza en <strong>menos de 6 meses</strong> gracias a la eficiencia estequiométrica.</p>
+                            <p data-i18n="roi_desc">Con el mapa <strong>MecaEco</strong>, reduces el consumo entre un <strong>10 % y un 15 %</strong> (1,0 – 1,5 l/100 km). El Pack MecaEco completo (<strong>239,00 €</strong>) se amortiza en <strong>5 a 8 meses</strong> en flotas y conductores intensivos.</p>
                         </div>
                         <div class="bento-mini-stats" aria-hidden="true">
-                            <div class="bento-mini-stat"><strong>-15%</strong><span>Consumo</span></div>
-                            <div class="bento-mini-stat"><strong>~350 €</strong><span>Ahorro / Año</span></div>
-                            <div class="bento-mini-stat"><strong>&lt; 6 Meses</strong><span>Payback Eco</span></div>
+                            <div class="bento-mini-stat"><strong>10–15 %</strong><span>Ahorro Fuel</span></div>
+                            <div class="bento-mini-stat"><strong>239,00 €</strong><span>Pack MecaEco</span></div>
+                            <div class="bento-mini-stat"><strong>5–8 Meses</strong><span>Amortización</span></div>
                         </div>
                     </div>
                     <div class="marketing-box anti-brick">
@@ -1504,35 +1523,89 @@
                 </div>
             </div>
 
+            <!-- VALIDATION, INNOVATION & SUSTAINABILITY (UZ3 / UZ4) -->
+            <div class="container reveal">
+                <h2 class="section-title" data-i18n="val_title">Validación, Innovación <span>y Sostenibilidad</span></h2>
+                <div class="validation-grid">
+                    <div class="validation-media">
+                        <img src="assets/validacion_circuito.jpg" alt="Validación en circuito con telemetría y conector MecaNode" loading="lazy">
+                    </div>
+                    <div>
+                        <p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.65;" data-i18n="val_intro">Antes del lanzamiento se validó el sistema con <strong>15 conductores piloto</strong> en MotorLand Aragón y el Circuito de Calafat, partiendo con <strong>45 reservas web</strong> y un laboratorio técnico en <strong>CEEI Aragón (Zaragoza)</strong>.</p>
+                        <div class="validation-pillars">
+                            <div class="validation-pillar">
+                                <strong data-i18n="val_p1_title">Seguridad física Anti-Brick y OTA</strong>
+                                <span data-i18n="val_p1_desc">Comprobación previa de batería (&gt;12,4 V), memoria ROM de 16 MB para restaurar el mapa de serie y firmware actualizable OTA.</span>
+                            </div>
+                            <div class="validation-pillar">
+                                <strong data-i18n="val_p2_title">Sostenibilidad y eficiencia MecaEco</strong>
+                                <span data-i18n="val_p2_desc">Reducción del 10 %–15 % en consumo y emisiones de CO₂ dentro de límites Euro 5/6, placa libre de plomo (RoHS 2011/65/UE) y alargamiento de la vida útil del vehículo.</span>
+                            </div>
+                            <div class="validation-pillar">
+                                <strong data-i18n="val_p3_title">Ética vial y transparencia ITV (RD 866/2010)</strong>
+                                <span data-i18n="val_p3_desc">Nunca anulamos sistemas de seguridad activa (ABS/ESP) ni anticontaminación, y ofrecemos Pack Homologación ITV para mapas deportivos.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
             <!-- FAQ SECTION -->
             <div class="container reveal">
                 <h2 class="section-title" data-i18n="faq_title">Preguntas <span>Frecuentes</span></h2>
                 <div class="faq-container">
                     <div class="faq-item">
                         <button type="button" class="faq-question" onclick="toggleFAQ(this)" aria-expanded="false" style="width: 100%; background: none; border: none; text-align: left; font-family: inherit;">
-                            <span data-i18n="faq_q1">¿Pierdo la garantía oficial de mi vehículo?</span>
+                            <span data-i18n="faq_q1">¿Puedo volver al mapa original antes de ir al concesionario o a la ITV?</span>
                             <i class="fas fa-chevron-down" aria-hidden="true"></i>
                         </button>
                         <div class="faq-answer" role="region">
-                            <p data-i18n="faq_a1">En absoluto. MecaNode realiza una copia de seguridad exacta (Bit a Bit) cifrada AES-256 en AWS Fráncfort. Puedes volver al mapa original gratis de por vida desde tu móvil en 3 minutos (Flash Counter reset) y cuentas con 3 años de garantía hardware y póliza RC de 300.000€.</p>
+                            <p data-i18n="faq_a1">Sí. MecaNode guarda una copia exacta de tu archivo de serie y un backup cifrado AES-256 en AWS Fráncfort. Puedes restaurar el mapa original gratis de por vida desde tu móvil en pocos minutos.</p>
                         </div>
                     </div>
                     <div class="faq-item">
                         <button type="button" class="faq-question" onclick="toggleFAQ(this)" aria-expanded="false" style="width: 100%; background: none; border: none; text-align: left; font-family: inherit;">
-                            <span data-i18n="faq_q2">¿Qué pasa si me quedo sin batería durante la instalación?</span>
+                            <span data-i18n="faq_q2">¿Qué pasa si cae la batería o el Bluetooth durante el flasheo?</span>
                             <i class="fas fa-chevron-down" aria-hidden="true"></i>
                         </button>
                         <div class="faq-answer" role="region">
-                            <p data-i18n="faq_a2">MecaNode verifica primero que la tensión supere los 12,4 V antes de escribir e incorpora 16 MB de memoria Flash Rescue ROM dedicada. Si cae el Bluetooth 5.2 o la batería, el dispositivo auto-restaura el sector de arranque en milisegundos. Riesgo cero de brickeo.</p>
+                            <p data-i18n="faq_a2">MecaNode verifica primero que la tensión supere los 12,4 V antes de escribir e incorpora 16 MB de memoria Flash Rescue ROM dedicada. Si se corta el Bluetooth 5.2 o la batería, restaura el arranque original automáticamente.</p>
                         </div>
                     </div>
                     <div class="faq-item">
                         <button type="button" class="faq-question" onclick="toggleFAQ(this)" aria-expanded="false" style="width: 100%; background: none; border: none; text-align: left; font-family: inherit;">
-                            <span data-i18n="faq_q3">¿Necesito conocimientos de mecánica?</span>
+                            <span data-i18n="faq_q3">¿Es compatible con mi centralita (Bosch MD1/MG1 u otras recientes)?</span>
                             <i class="fas fa-chevron-down" aria-hidden="true"></i>
                         </button>
                         <div class="faq-answer" role="region">
-                            <p data-i18n="faq_a3">No. El sistema está diseñado para que cualquiera pueda usarlo. Solo tienes que enchufar el MecaNode en el puerto OBD de debajo del volante, abrir nuestra App, y seguir las instrucciones en pantalla. Es tan sencillo como emparejar unos auriculares Bluetooth.</p>
+                            <p data-i18n="faq_a3">Cubre la mayoría de turismos y furgonetas turboalimentados en Europa desde 2008 vía puerto OBD-II. Para centralitas con protecciones recientes (como algunas Bosch MD1/MG1), puedes verificar la compatibilidad en el configurador o consultarnos gratis antes de comprar.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button type="button" class="faq-question" onclick="toggleFAQ(this)" aria-expanded="false" style="width: 100%; background: none; border: none; text-align: left; font-family: inherit;">
+                            <span data-i18n="faq_q4">¿Cómo afecta a la ITV y al RD 866/2010?</span>
+                            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                        <div class="faq-answer" role="region">
+                            <p data-i18n="faq_a4">Los mapas MecaEco respetan los límites de emisiones Euro 5/6 sin superar el 10 % de variación de potencia. Para Stage 1 y Stage 2 en vía pública ofrecemos el Pack Homologación ITV concertado con laboratorio acreditado y perito.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button type="button" class="faq-question" onclick="toggleFAQ(this)" aria-expanded="false" style="width: 100%; background: none; border: none; text-align: left; font-family: inherit;">
+                            <span data-i18n="faq_q5">¿Cuánto tarda el envío en Europa y qué garantía incluye?</span>
+                            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                        <div class="faq-answer" role="region">
+                            <p data-i18n="faq_a5">Enviamos desde CEEI Aragón (Zaragoza) bajo Incoterm DAP en 24–48 horas (España, Francia y Portugal; 48–72 h resto UE). Incluye 3 años de garantía de hardware con sustitución exprés y póliza de Responsabilidad Civil de 300.000 €.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button type="button" class="faq-question" onclick="toggleFAQ(this)" aria-expanded="false" style="width: 100%; background: none; border: none; text-align: left; font-family: inherit;">
+                            <span data-i18n="faq_q6">¿Necesito conocimientos de mecánica y qué soporte tengo?</span>
+                            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                        <div class="faq-answer" role="region">
+                            <p data-i18n="faq_a6">No necesitas experiencia previa. Conectas MecaNode bajo el volante, sigues la guía paso a paso de la app y cuentas con soporte directo en español desde Zaragoza y calibración en MecaCloud en menos de 2 horas.</p>
                         </div>
                     </div>
                 </div>
@@ -1549,7 +1622,7 @@
                     </div>
                     <div class="testi-card">
                         <div class="stars"><i class="fas fa-star" aria-hidden="true"></i><i class="fas fa-star" aria-hidden="true"></i><i class="fas fa-star" aria-hidden="true"></i><i class="fas fa-star" aria-hidden="true"></i><i class="fas fa-star" aria-hidden="true"></i></div>
-                        <p data-i18n="review2_text">"El Stage 1 en mi Golf ha despertado a una bestia. El soporte técnico del ingeniero Pablo fue de 10. MecaNode vale cada céntimo por la tranquilidad que da."</p>
+                        <p data-i18n="review2_text">"El Stage 1 en mi Golf ha despertado el coche por completo. El trato directo en español y el soporte técnico fueron de 10. MecaNode da mucha tranquilidad."</p>
                         <div class="testi-author" data-i18n="review2_author">Marcos V. — VW Golf GTI MK7</div>
                     </div>
                     <div class="testi-card">
@@ -1865,7 +1938,7 @@
                     <span class="toggle-label" data-i18n="bundle_label">Modalidad de compra:</span>
                     <div class="bundle-switch" role="group" aria-label="Selector de modalidad de compra">
                         <button type="button" class="switch-btn active" id="btn-mode-bundle" onclick="setPurchaseMode('bundle')">
-                            <i class="fas fa-box-open" aria-hidden="true"></i> <span data-i18n="bundle_btn_pack">Pack Completo: MecaNode + Mapa</span> <span class="discount-pill" data-i18n="bundle_discount">Ahorra 49€</span>
+                            <i class="fas fa-box-open" aria-hidden="true"></i> <span data-i18n="bundle_btn_pack">Pack Completo: MecaNode + Mapa</span> <span class="discount-pill" data-i18n="bundle_discount">Hasta -19,00 €</span>
                         </button>
                         <button type="button" class="switch-btn" id="btn-mode-sw" onclick="setPurchaseMode('sw')">
                             <i class="fas fa-cloud-download-alt" aria-hidden="true"></i> <span data-i18n="bundle_btn_sw">Solo Licencia Mapa (Ya tengo MecaNode)</span>
@@ -1878,7 +1951,7 @@
                     <div class="product-card">
                         <div class="badge badge-base" data-i18n="badge_hw">Base HW</div>
                         <div class="product-img-wrap">
-                            <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Dispositivo MecaNode OBD II" class="product-img-el" loading="lazy">
+                            <img src="assets/mecanode_desk.jpg" alt="Dispositivo MecaNode OBD II" class="product-img-el" loading="lazy">
                         </div>
                         <div class="product-info">
                             <h3 class="product-title" data-i18n="hw_title"><strong>MecaNode</strong> OBD II</h3>
@@ -1887,7 +1960,7 @@
                                 <div class="product-price">99,00 €</div>
                             </div>
                             <button class="btn btn-outline" style="width: 100%;" onclick="addToCart('MecaNode OBD II', 99, 'hw')" data-i18n="hw_btn">Añadir Solo Hardware</button>
-                            <div class="finance-text" data-i18n="hw_stock">Garantía 3 Años · Zaragoza (ES)</div>
+                            <div class="finance-text" data-i18n="hw_stock">Garantía 3 Años · CEEI Aragón (ES)</div>
                         </div>
                     </div>
 
@@ -1899,13 +1972,13 @@
                         </div>
                         <div class="product-info">
                             <h3 class="product-title" data-i18n="eco_title"><strong>MecaEco</strong> Map</h3>
-                            <p class="product-desc" data-i18n="eco_desc">Calibración para 'Daily Drivers' y flotas. Optimización estequiométrica: reduce el consumo entre 12% y 15% (1,0–1,5 l/100km) con máxima fiabilidad.</p>
+                            <p class="product-desc" data-i18n="eco_desc">Calibración para conducción diaria y flotas. Reduce el consumo entre un 10 % y un 15 % (1,0–1,5 l/100 km) dentro de límites Euro 5/6.</p>
                             <div class="pricing-wrap">
-                                <div class="price-old" data-old-bundle="248,00 €" data-old-sw="199,00 €">248,00 €</div>
-                                <div class="product-price dynamic-price" style="color: var(--success-green);" data-price-bundle="199" data-price-sw="149">199,00 €</div>
+                                <div class="price-old" data-old-bundle="248,00 €" data-old-sw="">248,00 €</div>
+                                <div class="product-price dynamic-price" style="color: var(--success-green);" data-price-bundle="239" data-price-sw="149">239,00 €</div>
                             </div>
                             <button class="btn btn-success dynamic-btn" style="width: 100%;" onclick="handleProductSelection('MecaEco Map', 149, 'eco')">Añadir Pack MecaEco Map + HW</button>
-                            <div class="finance-text" data-i18n="eco_finance">Amortización &lt; 6 meses</div>
+                            <div class="finance-text" data-i18n="eco_finance">Amortización en 5–8 meses</div>
                         </div>
                     </div>
 
@@ -1917,13 +1990,13 @@
                         </div>
                         <div class="product-info">
                             <h3 class="product-title" data-i18n="stage1_title"><strong>MecaSport</strong> Stage 1</h3>
-                            <p class="product-desc" data-i18n="stage1_desc">Pack de lanzamiento con piezas OEM. +20% a +35% potencia/par con límites térmicos EGT &lt; 850 °C y vuelta a stock gratis de por vida.</p>
+                            <p class="product-desc" data-i18n="stage1_desc">Calibración para vehículos de estricta serie. +20 % a +35 % par/potencia con límites térmicos EGT &lt; 850 °C y vuelta a serie gratis de por vida.</p>
                             <div class="pricing-wrap">
-                                <div class="price-old" data-old-bundle="298,00 €" data-old-sw="249,00 €">298,00 €</div>
-                                <div class="product-price dynamic-price" style="color: var(--accent-blue);" data-price-bundle="249" data-price-sw="199">249,00 €</div>
+                                <div class="price-old" data-old-bundle="298,00 €" data-old-sw="">298,00 €</div>
+                                <div class="product-price dynamic-price" style="color: var(--accent-blue);" data-price-bundle="279" data-price-sw="199">279,00 €</div>
                             </div>
                             <button class="btn btn-primary dynamic-btn" style="width: 100%;" onclick="handleProductSelection('MecaSport Stage 1', 199, 'stage1')">Añadir Pack MecaSport Stage 1 + HW</button>
-                            <div class="finance-text" data-i18n="stage1_finance">Pack Lanzamiento Completo</div>
+                            <div class="finance-text" data-i18n="stage1_finance">Pack MecaSport Stage 1 (-19,00 €)</div>
                         </div>
                     </div>
 
@@ -1935,13 +2008,42 @@
                         </div>
                         <div class="product-info">
                             <h3 class="product-title" data-i18n="stage2_title"><strong>MecaSport</strong> Stage 2</h3>
-                            <p class="product-desc" data-i18n="stage2_desc">Calibración a medida para hardware reforzado (downpipe, admisión, intercooler) y uso en circuito cerrado (Track Days / Off-Road). Pop &amp; Bangs incluidos.</p>
+                            <p class="product-desc" data-i18n="stage2_desc">Calibración avanzada para mejoras mecánicas periféricas (downpipe, admisión, intercooler) y tandas en circuito cerrado.</p>
                             <div class="pricing-wrap">
-                                <div class="price-old" data-old-bundle="348,00 €" data-old-sw="299,00 €">348,00 €</div>
-                                <div class="product-price dynamic-price" style="color: var(--accent-red);" data-price-bundle="299" data-price-sw="249">299,00 €</div>
+                                <div class="price-old" data-old-bundle="348,00 €" data-old-sw="">348,00 €</div>
+                                <div class="product-price dynamic-price" style="color: var(--accent-red);" data-price-bundle="329" data-price-sw="249">329,00 €</div>
                             </div>
                             <button class="btn btn-danger dynamic-btn" style="width: 100%;" onclick="handleProductSelection('MecaSport Stage 2', 249, 'stage2')">Añadir Pack MecaSport Stage 2 + HW</button>
-                            <div class="finance-text" data-i18n="stage2_finance">Uso Track Days / Mods HW</div>
+                            <div class="finance-text" data-i18n="stage2_finance">Pack MecaSport Stage 2 (-19,00 €)</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Canal B2B Talleres Colaboradores -->
+                <div class="b2b-section-card">
+                    <div class="b2b-grid">
+                        <div>
+                            <span class="bento-kpi-tag" style="margin-bottom: 0.7rem; display: inline-flex;" data-i18n="b2b_tag">CANAL PROFESIONAL B2B // TALLERES</span>
+                            <h3 style="font-size: 1.45rem; font-weight: 500; margin-bottom: 0.8rem;" data-i18n="b2b_section_title">Programa para Talleres Colaboradores</h3>
+                            <p style="color: var(--text-muted); font-size: 0.92rem; line-height: 1.65; margin-bottom: 1rem;" data-i18n="b2b_section_desc">Ofrece reprogramación y diagnosis avanzada en tu taller sin invertir 6.000 € en máquinas propias. Descuento directo del <strong>20 % sobre PVP</strong>, margen neto de <strong>40–50 € por coche</strong> y rappel adicional del <strong>5 %</strong> en créditos trimestrales desde 15 operaciones/mes.</p>
+                            <button type="button" class="btn btn-outline" onclick="navigate('contact')" data-i18n="b2b_cta">Solicitar Alta Taller B2B</button>
+                        </div>
+                        <div style="overflow-x: auto;">
+                            <table class="b2b-table">
+                                <thead>
+                                    <tr>
+                                        <th data-i18n="b2b_th_prod">Producto / Crédito</th>
+                                        <th class="num" data-i18n="b2b_th_pvp">PVP</th>
+                                        <th class="num" data-i18n="b2b_th_b2b">Tarifa B2B (-20 %)</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td>MecaNode OBD</td><td class="num">99,00 €</td><td class="num"><strong>79,20 €</strong></td></tr>
+                                    <tr><td>MecaEco Map</td><td class="num">149,00 €</td><td class="num"><strong>119,20 €</strong></td></tr>
+                                    <tr><td>MecaSport Stage 1</td><td class="num">199,00 €</td><td class="num"><strong>159,20 €</strong></td></tr>
+                                    <tr><td>MecaSport Stage 2</td><td class="num">249,00 €</td><td class="num"><strong>199,20 €</strong></td></tr>
+                                </tbody>
+                            </table>
                         </div>
                     </div>
                 </div>
@@ -1970,18 +2072,18 @@
                         <p data-i18n="about_p1"><strong>MecaTuning & Diagnostics</strong> nace de la sinergia entre la Ingeniería Mecatrónica y la Organización Industrial. El objetivo: erradicar el monopolio de los talleres tradicionales que cobran precios abusivos por un software genérico.</p>
                         
                         <div class="ceo-highlight">
-                            <p style="font-size: 1.15rem; font-style: italic; color: var(--text-main); font-weight: 400;" data-i18n="about_quote">"Llevamos la calibración a nivel de motorsport directamente a tu garaje. Sin intermediarios, sin esperas, con control total."</p>
-                            <p style="color: var(--text-muted); font-weight: 600; margin-top: 15px; letter-spacing: 1px; text-transform: uppercase; font-size: 0.8rem;" data-i18n="about_quote_author">Pablo Malo Vela — Socio Único, CEO &amp; CTO | EUPLA (Zaragoza)</p>
+                            <p style="font-size: 1.15rem; font-style: italic; color: var(--text-main); font-weight: 400;" data-i18n="about_quote">"Llevamos la calibración electrónica directamente a tu garaje. Sin intermediarios, sin esperas y con respaldo físico en el propio conector."</p>
+                            <p style="color: var(--text-muted); font-weight: 600; margin-top: 15px; letter-spacing: 1px; text-transform: uppercase; font-size: 0.8rem;" data-i18n="about_quote_author">Pablo Malo Vela — Socio único fundador | Doble Grado en Ing. Mecatrónica y Org. Industrial (EUPLA)</p>
                         </div>
                         
-                        <p data-i18n="about_p2">Constituida como <strong>MecaTuning &amp; Diagnostics OÜ (CIF VIES EE102986358)</strong> en Tallin mediante e-Residency, reinvertimos el 100% de la eficiencia fiscal (0% impuesto de sociedades no distribuido) en desarrollo. Nuestro laboratorio de I+D (35 m²) en <strong>Zaragoza, España</strong> (junto a PLAZA y MotorLand) y servidores AWS en <strong>Fráncfort</strong> dan servicio a toda la UE.</p>
+                        <p data-i18n="about_p2">Constituida como <strong>MecaTuning &amp; Diagnostics O.Ü. (CIF VIES EE102986358)</strong> en Tallin mediante e-Residency, reinvertimos el 100 % de los beneficios retenidos (0 % IS en Estonia) en stock y tecnología. Nuestro módulo técnico (32 m²) en el vivero <strong>CEEI Aragón (Zaragoza)</strong>, un técnico calibrador en la UE y los servidores AWS en <strong>Fráncfort</strong> dan servicio a toda Europa.</p>
                     </div>
                     
                     <div class="about-image-container">
-                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Servidores MecaCloud">
+                        <img src="assets/laboratorio_ceei.jpg" alt="Laboratorio técnico en CEEI Aragón Zaragoza" loading="lazy">
                         <div class="about-overlay">
-                            <h3 style="font-size: 1.3rem; font-weight: 300; letter-spacing: 2px; text-transform: uppercase;" data-i18n="about_card_title">MecaCloud · AWS Fráncfort</h3>
-                            <p style="color: var(--text-muted); font-size: 0.95rem; margin-top: 0.5rem; font-weight: 300;" data-i18n="about_card_desc">Telemetría cifrada AES-256 bajo RGPD con latencia &lt; 30 ms y retorno &lt; 120 min.</p>
+                            <h3 style="font-size: 1.3rem; font-weight: 300; letter-spacing: 2px; text-transform: uppercase;" data-i18n="about_card_title">CEEI Aragón · MecaCloud</h3>
+                            <p style="color: var(--text-muted); font-size: 0.95rem; margin-top: 0.5rem; font-weight: 300;" data-i18n="about_card_desc">Laboratorio técnico de 32 m² en Zaragoza y telemetría cifrada AES-256 bajo RGPD en AWS Fráncfort.</p>
                         </div>
                     </div>
                 </div>
@@ -2006,16 +2108,19 @@
                         <h4><i class="fas fa-microchip" style="color: var(--accent-blue);" aria-hidden="true"></i> <span data-i18n="about_hw_spec_title">Arquitectura MecaNode OBD Industrial</span></h4>
                         <ul>
                             <li><i class="fas fa-check" aria-hidden="true"></i> <span data-i18n="about_hw_spec1">PCB de 4 capas y microcontrolador 32-bit @ 160 MHz (CAN-Bus ISO 11898-2 + línea K/L).</span></li>
-                            <li><i class="fas fa-check" aria-hidden="true"></i> <span data-i18n="about_hw_spec2">16 MB de memoria Flash Rescue ROM + comprobación previa de batería &gt; 12,4V.</span></li>
-                            <li><i class="fas fa-check" aria-hidden="true"></i> <span data-i18n="about_hw_spec3">Carcasa ignífuga UL94-V0, pines CuBe oro (&gt;5.000 ciclos) y certificaciones CE / FCC / RoHS.</span></li>
+                            <li><i class="fas fa-check" aria-hidden="true"></i> <span data-i18n="about_hw_spec2">16 MB de memoria Flash Rescue ROM + comprobación previa de batería &gt; 12,4 V.</span></li>
+                            <li><i class="fas fa-check" aria-hidden="true"></i> <span data-i18n="about_hw_spec3">Carcasa ignífuga UL94-V0, marcado CE (CEM 2014/30/UE · RED 2014/53/UE) y RoHS 2011/65/UE.</span></li>
                         </ul>
+                        <div class="about-hw-media">
+                            <img src="assets/mecanode_exploded.jpg" alt="Arquitectura interna de MecaNode OBD" loading="lazy">
+                        </div>
                     </div>
                     <div class="about-word-card">
                         <h4><i class="fas fa-handshake" style="color: var(--success-green);" aria-hidden="true"></i> <span data-i18n="about_b2b_title">Canal B2B Talleres Asociados</span></h4>
                         <ul>
-                            <li><i class="fas fa-check" aria-hidden="true"></i> <span data-i18n="about_b2b_1">20% de descuento directo sobre PVP (MecaNode 79,20 € · Stage 1 159,20 €).</span></li>
-                            <li><i class="fas fa-check" aria-hidden="true"></i> <span data-i18n="about_b2b_2">Rápel adicional del 5% por volumen (&gt;15 operaciones mensuales) y portal propio.</span></li>
-                            <li><i class="fas fa-check" aria-hidden="true"></i> <span data-i18n="about_b2b_3">Cero inversión en bancos de potencia (60.000 €) o herramientas slave de 5.000 €.</span></li>
+                            <li><i class="fas fa-check" aria-hidden="true"></i> <span data-i18n="about_b2b_1">20 % de descuento directo sobre PVP (MecaNode 79,20 € · Stage 1 159,20 €).</span></li>
+                            <li><i class="fas fa-check" aria-hidden="true"></i> <span data-i18n="about_b2b_2">Rappel adicional del 5 % en créditos trimestrales desde 15 operaciones mensuales.</span></li>
+                            <li><i class="fas fa-check" aria-hidden="true"></i> <span data-i18n="about_b2b_3">Margen neto de 40–50 € por vehículo sin invertir 6.000 € en maquinaria propia.</span></li>
                         </ul>
                     </div>
                 </div>
@@ -2035,24 +2140,24 @@
                         <div class="info-item">
                             <div class="info-icon"><i class="fas fa-envelope" aria-hidden="true"></i></div>
                             <div class="info-text">
-                                <h4 data-i18n="contact_item_email">Email Técnico &amp; CEO</h4>
-                                <p>ceo@mecatuning.com<br>982462@unizar.es</p>
+                                <h4 data-i18n="contact_item_email">Contacto Directo y Soporte</h4>
+                                <p>982462@unizar.es<br>+34 642 624 557</p>
                             </div>
                         </div>
                         
                         <div class="info-item">
                             <div class="info-icon"><i class="fas fa-globe-europe" aria-hidden="true"></i></div>
                             <div class="info-text">
-                                <h4 data-i18n="contact_item_hq">Sede Fiscal (e-Residency UE)</h4>
-                                <p>MecaTuning &amp; Diagnostics OÜ<br>Lõõtsa tn 2a, 11415, Tallin (Estonia) · CIF: EE102986358</p>
+                                <h4 data-i18n="contact_item_hq">Sede Social (e-Residency UE)</h4>
+                                <p>MecaTuning &amp; Diagnostics O.Ü.<br>Lõõtsa tn 2a, 11415, Tallin (Estonia) · CIF VIES: EE102986358</p>
                             </div>
                         </div>
 
                         <div class="info-item">
                             <div class="info-icon"><i class="fas fa-microchip" aria-hidden="true"></i></div>
                             <div class="info-text">
-                                <h4 data-i18n="contact_item_rd">Laboratorio I+D &amp; Logística UE</h4>
-                                <p>Centro de Negocios / Vivero (35 m²) · CP 50001 Zaragoza (ES)<br>DHL Express / SEUR DPD (24-48h ES · 48-72h UE)</p>
+                                <h4 data-i18n="contact_item_rd">Centro Técnico CEEI Aragón y Logística</h4>
+                                <p>CEEI Aragón (Módulo 32 m²) · C/ María de Luna, 11, 50018 Zaragoza (España)<br>Envíos DAP UE 24–48 h (DHL / SEUR)</p>
                             </div>
                         </div>
                     </div>
@@ -2091,8 +2196,8 @@
             <i class="fab fa-cc-mastercard" style="transition: color 0.3s; cursor:pointer;" onmouseover="this.style.color='var(--text-muted)'" onmouseout="this.style.color='rgba(255,255,255,0.2)'" aria-hidden="true"></i>
             <i class="fab fa-paypal" style="transition: color 0.3s; cursor:pointer;" onmouseover="this.style.color='var(--text-muted)'" onmouseout="this.style.color='rgba(255,255,255,0.2)'" aria-hidden="true"></i>
         </div>
-        <p class="footer-text" data-i18n="footer_text">© 2026 MecaTuning &amp; Diagnostics OÜ (CIF EE102986358) · Tallin &amp; Zaragoza · High Performance Cloud Calibration.</p>
-        <p class="legal-footer-note" data-i18n="footer_legal">Aviso Legal: Los mapas MecaSport Stage 1 y Stage 2 están calibrados exclusivamente para competición o circuito cerrado (Track Days / Off-Road). Para circular por vías públicas es obligatoria la homologación individual conforme al RD 866/2010 y normativas Euro 6d/7. Tratamiento de datos cifrado bajo RGPD (UE) 2016/679 en AWS Fráncfort.</p>
+        <p class="footer-text" data-i18n="footer_text">© 2026 MecaTuning &amp; Diagnostics O.Ü. (CIF EE102986358) · Tallin (Estonia) &amp; CEEI Aragón (Zaragoza) · Calibración y Diagnosis Cloud.</p>
+        <p class="legal-footer-note" data-i18n="footer_legal">Aviso Legal y Normativa: Hardware MecaNode con marcado CE (CEM 2014/30/UE, RED 2014/53/UE y RoHS 2011/65/UE). Los mapas MecaEco mantienen emisiones Euro 5/6; para uso en vía pública de Stage 1 y Stage 2 es obligatoria su homologación conforme al RD 866/2010 (Pack Homologación ITV disponible). Datos cifrados bajo RGPD (UE) 2016/679 y LOPDGDD en AWS Fráncfort.</p>
     </footer>
 
     <!-- CHECKOUT MODAL (Realistic) -->
@@ -2120,7 +2225,7 @@
                 page_title_contact: "Soporte Técnico e Ingeniería | MecaTuning & Diagnostics",
 
                 trust_warranty: "Garantía 3 Años HW",
-                trust_shipping: "Envío EU 24-72h",
+                trust_shipping: "Envío DAP UE 24–48 h",
                 trust_secure: "Anti-Brick 16MB + SSL",
 
                 nav_home: "Inicio",
@@ -2152,24 +2257,40 @@
 
                 // Cajas de Marketing
                 roi_title: "Inversión Inteligente",
-                roi_desc: "Con el mapa <strong>MecaEco</strong>, reduces el consumo entre un <strong>12% y 15%</strong> (1,0 – 1,5 l/100 km). Con ~350€ de ahorro anual, el Pack Eco (199€) se amortiza en <strong>menos de 6 meses</strong> gracias a la eficiencia estequiométrica.",
+                roi_desc: "Con el mapa <strong>MecaEco</strong>, reduces el consumo entre un <strong>10 % y un 15 %</strong> (1,0 – 1,5 l/100 km). El Pack MecaEco completo (<strong>239,00 €</strong>) se amortiza en <strong>5 a 8 meses</strong> en flotas y conductores intensivos.",
                 anti_brick_title: "Rescue ROM Anti-Brick",
                 anti_brick_desc: "Nuestro hardware MecaNode incorpora <strong>16 MB de memoria Flash Rescue ROM dedicada</strong> y control de voltaje (&gt;12,4V). Si cae la conexión o la batería, auto-restaura el mapa original en milisegundos. Cobertura RC de 300.000€.",
 
+                // Validación y Sostenibilidad
+                val_title: "Validación, Innovación <span>y Sostenibilidad</span>",
+                val_intro: "Antes del lanzamiento se validó el sistema con <strong>15 conductores piloto</strong> en MotorLand Aragón y el Circuito de Calafat, partiendo con <strong>45 reservas web</strong> y un laboratorio técnico en <strong>CEEI Aragón (Zaragoza)</strong>.",
+                val_p1_title: "Seguridad física Anti-Brick y OTA",
+                val_p1_desc: "Comprobación previa de batería (&gt;12,4 V), memoria ROM de 16 MB para restaurar el mapa de serie y firmware actualizable OTA.",
+                val_p2_title: "Sostenibilidad y eficiencia MecaEco",
+                val_p2_desc: "Reducción del 10 %–15 % en consumo y emisiones de CO₂ dentro de límites Euro 5/6, placa libre de plomo (RoHS 2011/65/UE) y alargamiento de la vida útil del vehículo.",
+                val_p3_title: "Ética vial y transparencia ITV (RD 866/2010)",
+                val_p3_desc: "Nunca anulamos sistemas de seguridad activa (ABS/ESP) ni anticontaminación, y ofrecemos Pack Homologación ITV para mapas deportivos.",
+
                 // FAQs
                 faq_title: "Preguntas <span>Frecuentes</span>",
-                faq_q1: "¿Pierdo la garantía oficial de mi vehículo?",
-                faq_a1: "En absoluto. MecaNode realiza una copia de seguridad exacta (Bit a Bit) cifrada AES-256 en AWS Fráncfort. Puedes volver al mapa original gratis de por vida desde tu móvil en 3 minutos (Flash Counter reset) y cuentas con 3 años de garantía hardware y póliza RC de 300.000€.",
-                faq_q2: "¿Qué pasa si me quedo sin batería durante la instalación?",
-                faq_a2: "MecaNode verifica primero que la tensión supere los 12,4 V antes de escribir e incorpora 16 MB de memoria Flash Rescue ROM dedicada. Si cae el Bluetooth 5.2 o la batería, el dispositivo auto-restaura el sector de arranque en milisegundos. Riesgo cero de brickeo.",
-                faq_q3: "¿Necesito conocimientos de mecánica?",
-                faq_a3: "No. El sistema está diseñado para que cualquiera pueda usarlo. Solo tienes que enchufar el MecaNode en el puerto OBD de debajo del volante, abrir nuestra App, y seguir las instrucciones en pantalla. Es tan sencillo como emparejar unos auriculares Bluetooth.",
+                faq_q1: "¿Puedo volver al mapa original antes de ir al concesionario o a la ITV?",
+                faq_a1: "Sí. MecaNode guarda una copia exacta de tu archivo de serie y un backup cifrado AES-256 en AWS Fráncfort. Puedes restaurar el mapa original gratis de por vida desde tu móvil en pocos minutos.",
+                faq_q2: "¿Qué pasa si cae la batería o el Bluetooth durante el flasheo?",
+                faq_a2: "MecaNode verifica primero que la tensión supere los 12,4 V antes de escribir e incorpora 16 MB de memoria Flash Rescue ROM dedicada. Si se corta el Bluetooth 5.2 o la batería, restaura el arranque original automáticamente.",
+                faq_q3: "¿Es compatible con mi centralita (Bosch MD1/MG1 u otras recientes)?",
+                faq_a3: "Cubre la mayoría de turismos y furgonetas turboalimentados en Europa desde 2008 vía puerto OBD-II. Para centralitas con protecciones recientes (como algunas Bosch MD1/MG1), puedes verificar la compatibilidad en el configurador o consultarnos gratis antes de comprar.",
+                faq_q4: "¿Cómo afecta a la ITV y al RD 866/2010?",
+                faq_a4: "Los mapas MecaEco respetan los límites de emisiones Euro 5/6 sin superar el 10 % de variación de potencia. Para Stage 1 y Stage 2 en vía pública ofrecemos el Pack Homologación ITV concertado con laboratorio acreditado y perito.",
+                faq_q5: "¿Cuánto tarda el envío en Europa y qué garantía incluye?",
+                faq_a5: "Enviamos desde CEEI Aragón (Zaragoza) bajo Incoterm DAP en 24–48 horas (España, Francia y Portugal; 48–72 h resto UE). Incluye 3 años de garantía de hardware con sustitución exprés y póliza de Responsabilidad Civil de 300.000 €.",
+                faq_q6: "¿Necesito conocimientos de mecánica y qué soporte tengo?",
+                faq_a6: "No necesitas experiencia previa. Conectas MecaNode bajo el volante, sigues la guía paso a paso de la app y cuentas con soporte directo en español desde Zaragoza y calibración en MecaCloud en menos de 2 horas.",
 
                 // Testimonios
                 testimonials_title: "Lo que dicen <span>Nuestros Clientes</span>",
                 review1_text: "\"Mi León TDI gastaba 6L/100km y ahora no pasa de 5.1L. En menos de 6 meses habré recuperado el dinero. Lo hice en el parking en 10 minutos con el móvil.\"",
                 review1_author: "Alejandro G. — Seat León 2.0 TDI",
-                review2_text: "\"El Stage 1 en mi Golf ha despertado a una bestia. El soporte técnico del ingeniero Pablo fue de 10. MecaNode vale cada céntimo por la tranquilidad que da.\"",
+                review2_text: "\"El Stage 1 en mi Golf ha despertado el coche por completo. El trato directo en español y el soporte técnico fueron de 10. MecaNode da mucha tranquilidad.\"",
                 review2_author: "Marcos V. — VW Golf GTI MK7",
                 review3_text: "\"Envío rápido desde Zaragoza con DHL. Cero problemas al flashear por Bluetooth 5.2 y el coche empuja muchísimo más. La Rescue ROM de 16 MB me dio total confianza.\"",
                 review3_author: "Laura M. — BMW 118d",
@@ -2247,7 +2368,7 @@
 
                 bundle_label: "Modalidad de compra:",
                 bundle_btn_pack: "Pack Completo: MecaNode + Mapa",
-                bundle_discount: "Ahorra 49€",
+                bundle_discount: "Hasta -19,00 €",
                 bundle_btn_sw: "Solo Licencia Mapa (Ya tengo MecaNode)",
 
                 // Productos
@@ -2255,22 +2376,30 @@
                 hw_title: "<strong>MecaNode</strong> OBD II",
                 hw_desc: "Interfaz industrial PCB 4 capas y MCU 160 MHz. Bluetooth 5.2 BLE, carcasa ignífuga UL94-V0, pines CuBe oro y 16 MB de Rescue ROM Anti-Brick.",
                 hw_btn: "Añadir Solo Hardware",
-                hw_stock: "Garantía 3 Años · Zaragoza (ES)",
+                hw_stock: "Garantía 3 Años · CEEI Aragón (ES)",
 
                 badge_eco: "Eficiencia",
                 eco_title: "<strong>MecaEco</strong> Map",
-                eco_desc: "Calibración para 'Daily Drivers' y flotas. Optimización estequiométrica: reduce el consumo entre 12% y 15% (1,0–1,5 l/100km) con máxima fiabilidad.",
-                eco_finance: "Amortización &lt; 6 meses",
+                eco_desc: "Calibración para conducción diaria y flotas. Reduce el consumo entre un 10 % y un 15 % (1,0–1,5 l/100 km) dentro de límites Euro 5/6.",
+                eco_finance: "Amortización en 5–8 meses",
 
                 badge_sport: "Bestseller",
                 stage1_title: "<strong>MecaSport</strong> Stage 1",
-                stage1_desc: "Pack de lanzamiento con piezas OEM. +20% a +35% potencia/par con límites térmicos EGT &lt; 850 °C y vuelta a stock gratis de por vida.",
-                stage1_finance: "Pack Lanzamiento Completo",
+                stage1_desc: "Calibración para vehículos de estricta serie. +20 % a +35 % par/potencia con límites térmicos EGT &lt; 850 °C y vuelta a serie gratis de por vida.",
+                stage1_finance: "Pack MecaSport Stage 1 (-19,00 €)",
 
                 badge_extreme: "Extremo",
                 stage2_title: "<strong>MecaSport</strong> Stage 2",
-                stage2_desc: "Calibración a medida para hardware reforzado (downpipe, admisión, intercooler) y uso en circuito cerrado (Track Days / Off-Road). Pop &amp; Bangs incluidos.",
-                stage2_finance: "Uso Track Days / Mods HW",
+                stage2_desc: "Calibración avanzada para mejoras mecánicas periféricas (downpipe, admisión, intercooler) y tandas en circuito cerrado.",
+                stage2_finance: "Pack MecaSport Stage 2 (-19,00 €)",
+
+                b2b_tag: "CANAL PROFESIONAL B2B // TALLERES",
+                b2b_section_title: "Programa para Talleres Colaboradores",
+                b2b_section_desc: "Ofrece reprogramación y diagnosis avanzada en tu taller sin invertir 6.000 € en máquinas propias. Descuento directo del <strong>20 % sobre PVP</strong>, margen neto de <strong>40–50 € por coche</strong> y rappel adicional del <strong>5 %</strong> en créditos trimestrales desde 15 operaciones/mes.",
+                b2b_cta: "Solicitar Alta Taller B2B",
+                b2b_th_prod: "Producto / Crédito",
+                b2b_th_pvp: "PVP",
+                b2b_th_b2b: "Tarifa B2B (-20 %)",
 
                 btn_add_pack_prefix: "Añadir Pack",
                 btn_add_pack_suffix: "+ HW",
@@ -2281,10 +2410,13 @@
                 cart_empty_title: "Tu carrito está vacío",
                 cart_empty_desc: "El asfalto te espera. Configura tu upgrade ahora.",
                 cart_empty_btn: "Ir al Catálogo",
-                cart_upsell_missing_sw: "<strong>Falta Software:</strong> Añade el mapa MecaSport Stage 1 (199€) ahora y obtén <strong>49€ de descuento</strong> por Pack de Lanzamiento.",
-                cart_upsell_add_stage1: "+ Añadir Stage 1 (199€)",
-                cart_upsell_missing_hw: "<strong>Falta Hardware:</strong> Necesitas el módulo MecaNode OBD II (99€) para flashear este mapa. Añádelo con <strong>49€ de ahorro</strong> en el Pack.",
-                cart_upsell_add_hw: "+ Añadir MecaNode (99€)",
+                cart_upsell_missing_sw: "<strong>Falta Software:</strong> Añade el mapa MecaSport Stage 1 (199,00 €) ahora y ahorra <strong>19,00 €</strong> con el Pack (279,00 €).",
+                cart_upsell_add_stage1: "+ Añadir Stage 1 (199,00 €)",
+                cart_upsell_missing_hw: "<strong>Falta Hardware:</strong> Necesitas el conector MecaNode OBD II (99,00 €) para flashear este mapa. Añádelo con <strong>ahorro Pack</strong> (hasta -19,00 €).",
+                cart_upsell_add_hw: "+ Añadir MecaNode (99,00 €)",
+                cart_b2b_label: "Modo Taller Colaborador B2B (-20 % directo)",
+                cart_b2b_sub: "Tarifas B2B: MecaNode 79,20 € · Eco 119,20 € · Stage 1 159,20 € · Stage 2 199,20 € (+5 % rappel &gt;15 ops/mes).",
+                cart_b2b_discount: "Descuento Taller B2B (-20 %):",
                 cart_th_item: "Elemento",
                 cart_th_amount: "Importe",
                 cart_desc_hw: "Dispositivo Físico OBD II (BLE 5.2 · 16MB ROM)",
@@ -2292,7 +2424,7 @@
                 cart_vehicle_pending: "Vehículo pendiente de especificar",
                 cart_subtotal: "Subtotal:",
                 cart_discount_pack: "Descuento Pack (HW + SW):",
-                cart_shipping_label: "Logística UE (DHL/SEUR 24-72h):",
+                cart_shipping_label: "Logística UE (DAP DHL/SEUR 24–48 h):",
                 cart_shipping_free: "GRATUITO",
                 cart_total: "TOTAL:",
                 cart_encrypted: "Checkout encriptado AES-256 · RC 300.000€",
@@ -2304,31 +2436,31 @@
                 about_title: "Nuestra <span>Filosofía</span>",
                 about_h3: "Ingeniería al servicio del motor",
                 about_p1: "<strong>MecaTuning & Diagnostics</strong> nace de la sinergia entre la Ingeniería Mecatrónica y la Organización Industrial. El objetivo: erradicar el monopolio de los talleres tradicionales que cobran precios abusivos por un software genérico.",
-                about_quote: "\"Llevamos la calibración a nivel de motorsport directamente a tu garaje. Sin intermediarios, sin esperas, con control total.\"",
-                about_quote_author: "Pablo Malo Vela — Socio Único, CEO &amp; CTO | EUPLA (Zaragoza)",
-                about_p2: "Constituida como <strong>MecaTuning &amp; Diagnostics OÜ (CIF VIES EE102986358)</strong> en Tallin mediante e-Residency, reinvertimos el 100% de la eficiencia fiscal (0% impuesto de sociedades no distribuido) en desarrollo. Nuestro laboratorio de I+D (35 m²) en <strong>Zaragoza, España</strong> (junto a PLAZA y MotorLand) y servidores AWS en <strong>Fráncfort</strong> dan servicio a toda la UE.",
+                about_quote: "\"Llevamos la calibración electrónica directamente a tu garaje. Sin intermediarios, sin esperas y con respaldo físico en el propio conector.\"",
+                about_quote_author: "Pablo Malo Vela — Socio único fundador | Doble Grado en Ing. Mecatrónica y Org. Industrial (EUPLA)",
+                about_p2: "Constituida como <strong>MecaTuning &amp; Diagnostics O.Ü. (CIF VIES EE102986358)</strong> en Tallin mediante e-Residency, reinvertimos el 100 % de los beneficios retenidos (0 % IS en Estonia) en stock y tecnología. Nuestro módulo técnico (32 m²) en el vivero <strong>CEEI Aragón (Zaragoza)</strong>, un técnico calibrador en la UE y los servidores AWS en <strong>Fráncfort</strong> dan servicio a toda Europa.",
                 about_stat1: "Calibración MecaCloud",
                 about_stat2_val: "3 Años",
                 about_stat2: "Garantía HW + RC 300k€",
                 about_stat3: "Coste vs Taller Físico",
-                about_card_title: "MecaCloud · AWS Fráncfort",
-                about_card_desc: "Telemetría cifrada AES-256 bajo RGPD con latencia &lt; 30 ms y retorno &lt; 120 min.",
+                about_card_title: "CEEI Aragón · MecaCloud",
+                about_card_desc: "Laboratorio técnico de 32 m² en Zaragoza y telemetría cifrada AES-256 bajo RGPD en AWS Fráncfort.",
                 about_hw_spec_title: "Arquitectura MecaNode OBD Industrial",
                 about_hw_spec1: "PCB de 4 capas y microcontrolador 32-bit @ 160 MHz (CAN-Bus ISO 11898-2 + línea K/L).",
-                about_hw_spec2: "16 MB de memoria Flash Rescue ROM + comprobación previa de batería &gt; 12,4V.",
-                about_hw_spec3: "Carcasa ignífuga UL94-V0, pines CuBe oro (&gt;5.000 ciclos) y certificaciones CE / FCC / RoHS.",
+                about_hw_spec2: "16 MB de memoria Flash Rescue ROM + comprobación previa de batería &gt; 12,4 V.",
+                about_hw_spec3: "Carcasa ignífuga UL94-V0, marcado CE (CEM 2014/30/UE · RED 2014/53/UE) y RoHS 2011/65/UE.",
                 about_b2b_title: "Canal B2B Talleres Asociados",
-                about_b2b_1: "20% de descuento directo sobre PVP (MecaNode 79,20 € · Stage 1 159,20 €).",
-                about_b2b_2: "Rápel adicional del 5% por volumen (&gt;15 operaciones mensuales) y portal propio.",
-                about_b2b_3: "Cero inversión en bancos de potencia (60.000 €) o herramientas slave de 5.000 €.",
+                about_b2b_1: "20 % de descuento directo sobre PVP (MecaNode 79,20 € · Stage 1 159,20 €).",
+                about_b2b_2: "Rappel adicional del 5 % en créditos trimestrales desde 15 operaciones mensuales.",
+                about_b2b_3: "Margen neto de 40–50 € por vehículo sin invertir 6.000 € en maquinaria propia.",
 
                 // Contacto
                 contact_title: "Ingeniería & <span>Soporte</span>",
                 contact_direct_title: "Contacto Directo",
                 contact_direct_desc: "Sin bots ni intermediarios. Contacto directo con ingeniería para soporte B2C, talleres B2B o homologaciones RD 866/2010.",
-                contact_item_email: "Email Técnico &amp; CEO",
-                contact_item_hq: "Sede Fiscal (e-Residency UE)",
-                contact_item_rd: "Laboratorio I+D &amp; Logística UE",
+                contact_item_email: "Contacto Directo y Soporte",
+                contact_item_hq: "Sede Social (e-Residency UE)",
+                contact_item_rd: "Centro Técnico CEEI Aragón y Logística",
                 contact_form_title: "Consultar Vehículo",
                 contact_label_name: "Nombre",
                 contact_ph_name: "Tu nombre",
@@ -2341,19 +2473,19 @@
                 contact_btn_submit: "Enviar Consulta",
 
                 // Footer & Modal
-                footer_text: "© 2026 MecaTuning &amp; Diagnostics OÜ (CIF EE102986358) · Tallin &amp; Zaragoza · High Performance Cloud Calibration.",
-                footer_legal: "Aviso Legal: Los mapas MecaSport Stage 1 y Stage 2 están calibrados exclusivamente para competición o circuito cerrado (Track Days / Off-Road). Para circular por vías públicas es obligatoria la homologación individual conforme al RD 866/2010 y normativas Euro 6d/7. Tratamiento de datos cifrado bajo RGPD (UE) 2016/679 en AWS Fráncfort.",
-                modal_processing: "Procesando Pago...",
+                footer_text: "© 2026 MecaTuning &amp; Diagnostics O.Ü. (CIF EE102986358) · Tallin (Estonia) &amp; CEEI Aragón (Zaragoza) · Calibración y Diagnosis Cloud.",
+                footer_legal: "Aviso Legal y Normativa: Hardware MecaNode con marcado CE (CEM 2014/30/UE, RED 2014/53/UE y RoHS 2011/65/UE). Los mapas MecaEco mantienen emisiones Euro 5/6; para uso en vía pública de Stage 1 y Stage 2 es obligatoria su homologación conforme al RD 866/2010 (Pack Homologación ITV disponible). Datos cifrados bajo RGPD (UE) 2016/679 y LOPDGDD en AWS Fráncfort.",
+                modal_processing: "Processing",
                 modal_connecting: "Conectando con la pasarela bancaria",
                 modal_ssl: "Entorno Encriptado SSL de 256 bits.",
 
                 // Toasts & Dinámicos
-                toast_pack_added: "<strong>Pack {map} + MecaNode</strong> añadido (Dto. Pack -49€ aplicado)",
+                toast_pack_added: "<strong>Pack {map} + MecaNode</strong> añadido (descuento Pack aplicado)",
                 toast_updated: "Actualizado a <strong>{item}</strong> en tu configuración",
                 toast_added: "<strong>{item}</strong> añadido al carrito",
                 toast_removed: "Elemento eliminado del carrito",
                 toast_paid: "¡Pago completado con éxito! Recibirás tu MecaNode y credenciales MecaCloud pronto.",
-                toast_contact_sent: "Mensaje enviado, {name}. Un ingeniero te responderá pronto.",
+                toast_contact_sent: "Mensaje enviado, {name}. Te responderemos muy pronto.",
                 btn_added_feedback: "¡Añadido! Ir al Carrito →"
             },
             en: {
@@ -2365,7 +2497,7 @@
                 page_title_contact: "Technical Support & Engineering | MecaTuning & Diagnostics",
 
                 trust_warranty: "3-Year HW Warranty",
-                trust_shipping: "24-72h EU Shipping",
+                trust_shipping: "24-48h EU DAP Shipping",
                 trust_secure: "16MB Anti-Brick + SSL",
 
                 nav_home: "Home",
@@ -2397,24 +2529,40 @@
 
                 // Cajas de Marketing
                 roi_title: "Smart Investment",
-                roi_desc: "With the <strong>MecaEco</strong> map, drivers cut fuel use by <strong>12% to 15%</strong> (1.0–1.5 L/100km). Saving ~€350 yearly, the Pack Eco (€199) pays for itself in <strong>under 6 months</strong> via stoichiometric efficiency.",
+                roi_desc: "With the <strong>MecaEco</strong> map, drivers cut fuel use by <strong>10% to 15%</strong> (1.0–1.5 L/100km). The full MecaEco Pack (<strong>€239.00</strong>) pays for itself in <strong>5 to 8 months</strong> for fleets and high-mileage drivers.",
                 anti_brick_title: "Anti-Brick Rescue ROM",
                 anti_brick_desc: "Our MecaNode hardware integrates <strong>16 MB dedicated Flash Rescue ROM</strong> and voltage check (&gt;12.4V). If BLE drops or battery fails, it auto-restores OEM boot in milliseconds. Backed by €300,000 Liability Insurance.",
 
+                // Validation & Sustainability
+                val_title: "Track Validation, Innovation <span>& Sustainability</span>",
+                val_intro: "Before launch, the system was validated with <strong>15 pilot drivers</strong> at MotorLand Aragón and Calafat Circuit, starting with <strong>45 web pre-orders</strong> and our technical lab at <strong>CEEI Aragón (Zaragoza)</strong>.",
+                val_p1_title: "Anti-Brick hardware safety & OTA",
+                val_p1_desc: "Pre-flash voltage check (&gt;12.4V), 16 MB Rescue ROM to restore factory software, and OTA-updatable firmware.",
+                val_p2_title: "Sustainability & MecaEco efficiency",
+                val_p2_desc: "10%–15% fuel and CO₂ reduction within Euro 5/6 limits, lead-free PCB (RoHS 2011/65/EU), and extended vehicle service life.",
+                val_p3_title: "Road ethics & ITV transparency (RD 866/2010)",
+                val_p3_desc: "We never disable active safety systems (ABS/ESP) or emissions hardware, and offer an accredited ITV Homologation Pack.",
+
                 // FAQs
                 faq_title: "Frequently Asked <span>Questions</span>",
-                faq_q1: "Do I void my vehicle's official warranty?",
-                faq_a1: "Not at all. MecaNode creates an AES-256 bit-for-bit backup on AWS Frankfurt. You can revert to factory stock for free for life from your phone in 3 minutes (Flash Counter reset), plus you get a 3-year hardware warranty and €300k liability cover.",
-                faq_q2: "What happens if my battery dies during installation?",
-                faq_a2: "MecaNode verifies battery voltage (&gt;12.4V) before flashing and includes 16 MB dedicated Flash Rescue ROM. If Bluetooth 5.2 or battery power drops, hardware rescue mode restores the ECU boot sector in milliseconds. Zero bricking risk.",
-                faq_q3: "Do I need mechanical knowledge?",
-                faq_a3: "No. The system is engineered for anyone to use. Just plug MecaNode into the OBD port under your steering wheel, launch our app, and follow the on-screen instructions. It is as simple as pairing Bluetooth headphones.",
+                faq_q1: "Can I revert to the original map before visiting a dealer or ITV?",
+                faq_a1: "Yes. MecaNode keeps a physical copy of your factory file plus an AES-256 encrypted backup on AWS Frankfurt. You can restore the stock OEM map free for life from your phone in minutes.",
+                faq_q2: "What happens if my battery dies or Bluetooth drops during flashing?",
+                faq_a2: "MecaNode verifies battery voltage (&gt;12.4V) before writing and includes 16 MB dedicated Flash Rescue ROM. If Bluetooth 5.2 or battery power drops, it automatically restores the OEM boot sector.",
+                faq_q3: "Is it compatible with my ECU (Bosch MD1/MG1 or newer models)?",
+                faq_a3: "It covers most European turbocharged passenger cars and vans from 2008 onwards via OBD-II. For newer protected ECUs (such as some Bosch MD1/MG1), verify compatibility in the configurator or ask us for free before buying.",
+                faq_q4: "How does it comply with ITV and RD 866/2010?",
+                faq_a4: "MecaEco maps stay within Euro 5/6 emission limits and under 10% power variation. For public-road use of Stage 1 and Stage 2, we offer an accredited ITV Homologation Pack.",
+                faq_q5: "How fast is EU shipping and what warranty is included?",
+                faq_a5: "Dispatched from CEEI Aragón (Zaragoza) under DAP Incoterm in 24–48h (Spain, France, Portugal; 48–72h rest of EU). Includes 3-year hardware warranty and €300,000 liability cover.",
+                faq_q6: "Do I need mechanical experience and what support do I get?",
+                faq_a6: "No prior experience needed. Plug MecaNode under the steering wheel, follow the guided app, and get direct support from Zaragoza with MecaCloud calibration in under 2 hours.",
 
                 // Testimonios
                 testimonials_title: "What <span>Our Customers</span> Say",
-                review1_text: "\"My León TDI used 6L/100km and now stays under 5.1L. Paid back in less than 6 months. Did it in my parking spot in 10 minutes from my phone.\"",
+                review1_text: "\"My León TDI used 6L/100km and now stays under 5.1L. Paid back in 6 months. Did it in my parking spot in 10 minutes from my phone.\"",
                 review1_author: "Alejandro G. — Seat León 2.0 TDI",
-                review2_text: "\"Stage 1 on my Golf woke up a beast. Support from engineer Pablo was 10/10. MecaNode is worth every penny for the peace of mind it delivers.\"",
+                review2_text: "\"Stage 1 on my Golf transformed the car. Direct support in Spanish was 10/10. MecaNode is worth every euro for the peace of mind.\"",
                 review2_author: "Marcos V. — VW Golf GTI MK7",
                 review3_text: "\"Fast DHL delivery from Zaragoza. Zero flashing issues over Bluetooth 5.2 and the car pulls way harder. The 16 MB Rescue ROM gave me total confidence.\"",
                 review3_author: "Laura M. — BMW 118d",
@@ -2492,7 +2640,7 @@
 
                 bundle_label: "Purchase mode:",
                 bundle_btn_pack: "Full Pack: MecaNode + Map",
-                bundle_discount: "Save €49",
+                bundle_discount: "Save up to €19",
                 bundle_btn_sw: "Map License Only (Already own MecaNode)",
 
                 // Productos
@@ -2500,22 +2648,30 @@
                 hw_title: "<strong>MecaNode</strong> OBD II",
                 hw_desc: "Industrial 4-layer PCB interface with 160 MHz MCU. Bluetooth 5.2 BLE, flame-retardant UL94-V0 shell, gold CuBe pins, and 16 MB Anti-Brick Rescue ROM.",
                 hw_btn: "Add Hardware Only",
-                hw_stock: "3-Yr Warranty · Zaragoza (ES)",
+                hw_stock: "3-Yr Warranty · CEEI Aragón (ES)",
 
                 badge_eco: "Efficiency",
                 eco_title: "<strong>MecaEco</strong> Map",
-                eco_desc: "Calibration for daily drivers and commercial fleets. Stoichiometric tuning cuts fuel use 12% to 15% (1.0–1.5 L/100km) with OEM reliability.",
-                eco_finance: "Payback &lt; 6 months",
+                eco_desc: "Calibration for daily drivers and commercial fleets. Cuts fuel use 10% to 15% (1.0–1.5 L/100km) within Euro 5/6 limits.",
+                eco_finance: "Payback in 5–8 months",
 
                 badge_sport: "Bestseller",
                 stage1_title: "<strong>MecaSport</strong> Stage 1",
-                stage1_desc: "Launch Pack for stock OEM hardware. +20% to +35% power/torque with EGT &lt; 850 °C safety limits and free lifetime revert to stock.",
-                stage1_finance: "Complete Launch Pack",
+                stage1_desc: "Calibration for stock OEM hardware. +20% to +35% power/torque with EGT &lt; 850 °C safety limits and free lifetime revert to stock.",
+                stage1_finance: "MecaSport Stage 1 Pack (-€19.00)",
 
                 badge_extreme: "Extreme",
                 stage2_title: "<strong>MecaSport</strong> Stage 2",
-                stage2_desc: "Custom calibration for upgraded bolt-ons (downpipe, intake, intercooler) and closed-circuit Track Days / Off-Road use. Includes Pop &amp; Bangs.",
-                stage2_finance: "Track Day / Hardware Mods",
+                stage2_desc: "Custom calibration for upgraded bolt-ons (downpipe, intake, intercooler) and closed-circuit Track Days.",
+                stage2_finance: "MecaSport Stage 2 Pack (-€19.00)",
+
+                b2b_tag: "B2B PROFESSIONAL CHANNEL // WORKSHOPS",
+                b2b_section_title: "Partner Workshop Program",
+                b2b_section_desc: "Offer advanced ECU remapping and diagnostics in your workshop without investing €6,000 in proprietary hardware. Flat <strong>20% discount off RRP</strong>, <strong>€40–50 net margin per vehicle</strong>, and extra <strong>5% quarterly rebate</strong> from 15 jobs/month.",
+                b2b_cta: "Apply for B2B Workshop Account",
+                b2b_th_prod: "Product / Credit",
+                b2b_th_pvp: "RRP",
+                b2b_th_b2b: "B2B Rate (-20%)",
 
                 btn_add_pack_prefix: "Add Pack",
                 btn_add_pack_suffix: "+ HW",
@@ -2526,10 +2682,13 @@
                 cart_empty_title: "Your cart is empty",
                 cart_empty_desc: "The tarmac awaits. Configure your upgrade now.",
                 cart_empty_btn: "Browse Catalog",
-                cart_upsell_missing_sw: "<strong>Missing Software:</strong> Add MecaSport Stage 1 (€199) now and save <strong>€49</strong> with the Launch Bundle.",
-                cart_upsell_add_stage1: "+ Add Stage 1 (€199)",
-                cart_upsell_missing_hw: "<strong>Missing Hardware:</strong> You need the MecaNode OBD II module (€99) to flash this map. Add it for <strong>€49 bundle savings</strong>.",
-                cart_upsell_add_hw: "+ Add MecaNode (€99)",
+                cart_upsell_missing_sw: "<strong>Missing Software:</strong> Add MecaSport Stage 1 (€199.00) now and save <strong>€19.00</strong> with the Pack (€279.00).",
+                cart_upsell_add_stage1: "+ Add Stage 1 (€199.00)",
+                cart_upsell_missing_hw: "<strong>Missing Hardware:</strong> You need the MecaNode OBD II module (€99.00) to flash this map. Add it for <strong>Pack savings</strong> (up to -€19.00).",
+                cart_upsell_add_hw: "+ Add MecaNode (€99.00)",
+                cart_b2b_label: "B2B Partner Workshop Mode (-20% direct discount)",
+                cart_b2b_sub: "B2B rates: MecaNode €79.20 · Eco €119.20 · Stage 1 €159.20 · Stage 2 €199.20 (+5% rebate &gt;15 jobs/mo).",
+                cart_b2b_discount: "B2B Workshop Discount (-20%):",
                 cart_th_item: "Item",
                 cart_th_amount: "Amount",
                 cart_desc_hw: "Physical OBD II Device (BLE 5.2 · 16MB ROM)",
@@ -2537,7 +2696,7 @@
                 cart_vehicle_pending: "Vehicle pending specification",
                 cart_subtotal: "Subtotal:",
                 cart_discount_pack: "Bundle Discount (HW + SW):",
-                cart_shipping_label: "EU Logistics (DHL/SEUR 24-72h):",
+                cart_shipping_label: "EU Logistics (DAP DHL/SEUR 24–48h):",
                 cart_shipping_free: "FREE",
                 cart_total: "TOTAL:",
                 cart_encrypted: "AES-256 Encrypted Checkout · €300k Liability",
@@ -2549,31 +2708,31 @@
                 about_title: "Our <span>Philosophy</span>",
                 about_h3: "Engineering at the service of the engine",
                 about_p1: "<strong>MecaTuning & Diagnostics</strong> was born from the synergy between Mechatronics Engineering and Industrial Management. Our goal: disrupt traditional workshops charging inflated fees for generic file maps.",
-                about_quote: "\"We bring motorsport-level calibration directly into your garage. No middlemen, no waiting, complete control.\"",
-                about_quote_author: "Pablo Malo Vela — Sole Shareholder, CEO &amp; CTO | EUPLA (Zaragoza)",
-                about_p2: "Incorporated as <strong>MecaTuning &amp; Diagnostics OÜ (VAT EE102986358)</strong> in Tallinn via e-Residency, we reinvest 100% of tax efficiency (0% retained corporate tax) into R&D. Our 35 m² R&D lab in <strong>Zaragoza, Spain</strong> (near PLAZA &amp; MotorLand) and AWS servers in <strong>Frankfurt</strong> serve the entire EU.",
+                about_quote: "\"We bring electronic calibration directly into your garage. No middlemen, no waiting, with hardware-level backup inside the connector.\"",
+                about_quote_author: "Pablo Malo Vela — Sole Shareholder | Double Degree in Mechatronics & Industrial Eng. (EUPLA)",
+                about_p2: "Incorporated as <strong>MecaTuning &amp; Diagnostics O.Ü. (VAT EE102986358)</strong> in Tallinn via e-Residency, we reinvest 100% of retained profits (0% corporate tax in Estonia) into hardware stock and cloud R&amp;D. Our 32 m² technical lab at <strong>CEEI Aragón (Zaragoza)</strong>, our EU calibration specialist, and AWS servers in <strong>Frankfurt</strong> serve customers across Europe.",
                 about_stat1: "MecaCloud Calibration",
                 about_stat2_val: "3 Years",
                 about_stat2: "HW Warranty + €300k RC",
                 about_stat3: "Cost vs Workshops",
-                about_card_title: "MecaCloud · AWS Frankfurt",
-                about_card_desc: "AES-256 encrypted GDPR telemetry with &lt; 30 ms latency and &lt; 120 min turnaround.",
+                about_card_title: "CEEI Aragón · MecaCloud",
+                about_card_desc: "32 m² technical lab in Zaragoza and AES-256 GDPR telemetry on AWS Frankfurt.",
                 about_hw_spec_title: "Industrial MecaNode OBD Hardware",
                 about_hw_spec1: "4-layer industrial PCB &amp; 32-bit @ 160 MHz MCU (CAN-Bus ISO 11898-2 + K/L line).",
                 about_hw_spec2: "16 MB dedicated Flash Rescue ROM + pre-flash battery check (&gt; 12.4V).",
-                about_hw_spec3: "UL94-V0 flame-retardant housing, gold-plated CuBe pins (&gt;5,000 cycles) &amp; CE / FCC / RoHS.",
+                about_hw_spec3: "UL94-V0 flame-retardant shell, CE (EMC 2014/30/EU · RED 2014/53/EU) &amp; RoHS 2011/65/EU.",
                 about_b2b_title: "B2B Partner Workshop Network",
                 about_b2b_1: "20% flat wholesale discount off RRP (MecaNode €79.20 · Stage 1 €159.20).",
-                about_b2b_2: "Extra 5% volume rebate (&gt;15 flashes/month) with dedicated workshop portal.",
-                about_b2b_3: "Zero capital expenditure vs €60,000 dynos or €5,000 slave flashing tools.",
+                about_b2b_2: "Extra 5% quarterly credit rebate from 15 jobs/month.",
+                about_b2b_3: "€40–50 net margin per car without investing €6,000 in proprietary hardware.",
 
                 // Contacto
                 contact_title: "Engineering & <span>Support</span>",
                 contact_direct_title: "Direct Contact",
                 contact_direct_desc: "No automated bots or middlemen. Speak directly with calibration engineers for B2C support, B2B workshops, or RD 866/2010 homologation inquiries.",
-                contact_item_email: "Technical &amp; CEO Email",
+                contact_item_email: "Direct Contact &amp; Support",
                 contact_item_hq: "Corporate HQ (EU e-Residency)",
-                contact_item_rd: "R&amp;D Lab &amp; EU Logistics",
+                contact_item_rd: "CEEI Aragón Technical Center &amp; Logistics",
                 contact_form_title: "Vehicle Inquiry",
                 contact_label_name: "Name",
                 contact_ph_name: "Your name",
@@ -2586,19 +2745,19 @@
                 contact_btn_submit: "Send Inquiry",
 
                 // Footer & Modal
-                footer_text: "© 2026 MecaTuning &amp; Diagnostics OÜ (VAT EE102986358) · Tallinn &amp; Zaragoza · High Performance Cloud Calibration.",
-                footer_legal: "Legal Notice: MecaSport Stage 1 and Stage 2 calibrations are designed exclusively for closed-circuit competition (Track Days) or Off-Road vehicles. Public road use requires individual vehicle homologation under Spanish RD 866/2010 and Euro 6d/7 rules. Telemetry encrypted under GDPR (EU) 2016/679 on AWS Frankfurt.",
+                footer_text: "© 2026 MecaTuning &amp; Diagnostics O.Ü. (VAT EE102986358) · Tallinn (Estonia) &amp; CEEI Aragón (Zaragoza) · Cloud Calibration &amp; Diagnostics.",
+                footer_legal: "Legal Notice: MecaNode hardware carries CE marking (EMC 2014/30/EU, RED 2014/53/EU & RoHS 2011/65/EU). MecaEco complies with Euro 5/6 limits; public-road use of Stage 1 & 2 requires individual homologation under RD 866/2010 (ITV Homologation Pack available). Data encrypted under GDPR (EU) 2016/679 on AWS Frankfurt.",
                 modal_processing: "Processing Payment...",
                 modal_connecting: "Connecting to banking gateway",
                 modal_ssl: "256-bit SSL Encrypted Environment.",
 
                 // Toasts & Dinámicos
-                toast_pack_added: "<strong>{map} + MecaNode Pack</strong> added (-€49 Launch discount applied)",
+                toast_pack_added: "<strong>{map} + MecaNode Pack</strong> added (Pack discount applied)",
                 toast_updated: "Updated to <strong>{item}</strong> in your setup",
                 toast_added: "<strong>{item}</strong> added to cart",
                 toast_removed: "Item removed from cart",
                 toast_paid: "Payment successful! You will receive your MecaNode & MecaCloud access shortly.",
-                toast_contact_sent: "Message sent, {name}. An engineer will get back to you shortly.",
+                toast_contact_sent: "Message sent, {name}. We will get back to you shortly.",
                 btn_added_feedback: "Added! Go to Cart →"
             }
         };
@@ -4287,6 +4446,10 @@
             calculateGains();
         }
 
+        function formatEUR(num) {
+            return Number(num || 0).toFixed(2).replace('.', ',') + ' €';
+        }
+
         function setPurchaseMode(mode) {
             purchaseMode = mode;
             const btnBundle = document.getElementById('btn-mode-bundle');
@@ -4296,7 +4459,7 @@
 
             document.querySelectorAll('.dynamic-price').forEach(el => {
                 const price = mode === 'bundle' ? el.dataset.priceBundle : el.dataset.priceSw;
-                el.textContent = `${price},00 €`;
+                el.textContent = formatEUR(price);
             });
 
             document.querySelectorAll('.price-old').forEach(el => {
@@ -4425,6 +4588,42 @@
             if (counter) counter.innerText = cart.length;
         }
 
+        let b2bMode = false;
+        function toggleB2BMode() {
+            b2bMode = !b2bMode;
+            renderCart();
+        }
+
+        function calculateCartTotals(items, isB2B) {
+            const subtotal = items.reduce((acc, it) => acc + Number(it.price || 0), 0);
+            if (isB2B) {
+                const b2bDiscount = Math.round(subtotal * 0.20 * 100) / 100;
+                return {
+                    subtotal,
+                    packDiscount: 0,
+                    b2bDiscount,
+                    finalTotal: Math.max(0, subtotal - b2bDiscount)
+                };
+            }
+            const hwCount = items.filter(it => it.type === 'hw').length;
+            const swItems = items
+                .filter(it => it.type === 'sw')
+                .slice()
+                .sort((a, b) => Number(b.price) - Number(a.price));
+            const pairs = Math.min(hwCount, swItems.length);
+            let packDiscount = 0;
+            for (let i = 0; i < pairs; i++) {
+                const swName = (swItems[i].name || '').toLowerCase();
+                packDiscount += swName.includes('eco') ? 9 : 19;
+            }
+            return {
+                subtotal,
+                packDiscount,
+                b2bDiscount: 0,
+                finalTotal: Math.max(0, subtotal - packDiscount)
+            };
+        }
+
         function renderCart() {
             const container = document.getElementById('cart-content');
             if (!container) return;
@@ -4443,10 +4642,11 @@
 
             const hasHW = cart.some(item => item.type === 'hw');
             const hasSW = cart.some(item => item.type === 'sw');
-            const isBundle = hasHW && hasSW;
+            const totals = calculateCartTotals(cart, b2bMode);
+            const isBundle = totals.packDiscount > 0;
             
             let warningHTML = '';
-            if (hasHW && !hasSW) {
+            if (!b2bMode && hasHW && !hasSW) {
                 warningHTML = `
                     <div class="cart-upsell-banner">
                         <div style="display: flex; align-items: center; gap: 15px; font-weight: 300;">
@@ -4455,7 +4655,7 @@
                         </div>
                         <button class="btn btn-primary" style="padding: 0.7rem 1.2rem; font-size: 0.75rem;" onclick="addToCart('MecaSport Stage 1', 199, 'sw'); renderCart();">${t('cart_upsell_add_stage1')}</button>
                     </div>`;
-            } else if (!hasHW && hasSW) {
+            } else if (!b2bMode && !hasHW && hasSW) {
                 warningHTML = `
                     <div class="cart-upsell-banner">
                         <div style="display: flex; align-items: center; gap: 15px; font-weight: 300;">
@@ -4466,11 +4666,9 @@
                     </div>`;
             }
 
-            let subtotal = 0;
             let rowsHTML = '';
 
             cart.forEach(item => {
-                subtotal += item.price;
                 const vehicleText = escapeHtml(item.vehicle) || t('cart_vehicle_pending');
                 const descText = item.type === 'hw' ? t('cart_desc_hw') : `${t('cart_desc_sw')} (${vehicleText})`;
                 rowsHTML += `
@@ -4482,7 +4680,7 @@
                                 ${descText}
                             </div>
                         </td>
-                        <td style="text-align: right;" class="cart-item-price">${item.price.toFixed(2)} €</td>
+                        <td style="text-align: right;" class="cart-item-price">${formatEUR(item.price)}</td>
                         <td style="text-align: right; width: 60px;">
                             <button class="cart-remove" aria-label="${t('cart_remove_aria')} ${escapeHtml(item.name)}" onclick="removeFromCart(${item.id})"><i class="fas fa-times" aria-hidden="true"></i></button>
                         </td>
@@ -4490,11 +4688,17 @@
                 `;
             });
 
-            const discount = isBundle ? 49 : 0;
-            const finalTotal = Math.max(0, subtotal - discount);
-
             container.innerHTML = `
                 ${warningHTML}
+                <div class="b2b-toggle-bar">
+                    <div>
+                        <strong style="display:block; font-size:0.92rem; color:#fff;">${t('cart_b2b_label')}</strong>
+                        <span style="font-size:0.8rem; color:var(--text-muted);">${t('cart_b2b_sub')}</span>
+                    </div>
+                    <button type="button" id="btn-b2b-toggle" class="btn ${b2bMode ? 'btn-primary' : 'btn-outline'}" style="padding: 0.55rem 1rem; font-size: 0.75rem;" onclick="toggleB2BMode()">
+                        ${b2bMode ? 'B2B ON (-20 %)' : 'B2B OFF'}
+                    </button>
+                </div>
                 <div style="overflow-x: auto;">
                     <table class="cart-table">
                         <thead>
@@ -4508,12 +4712,13 @@
                     </table>
                 </div>
                 <div class="cart-summary">
-                    <div class="summary-row"><span>${t('cart_subtotal')}</span> <span>${subtotal.toFixed(2)} €</span></div>
-                    ${isBundle ? `<div class="summary-row" style="color: var(--success-green);"><span>${t('cart_discount_pack')}</span> <span>-49.00 €</span></div>` : ''}
+                    <div class="summary-row"><span>${t('cart_subtotal')}</span> <span>${formatEUR(totals.subtotal)}</span></div>
+                    ${isBundle ? `<div class="summary-row" style="color: var(--success-green);"><span>${t('cart_discount_pack')}</span> <span>-${formatEUR(totals.packDiscount)}</span></div>` : ''}
+                    ${b2bMode ? `<div class="summary-row" style="color: var(--accent-blue);"><span>${t('cart_b2b_discount')}</span> <span>-${formatEUR(totals.b2bDiscount)}</span></div>` : ''}
                     <div class="summary-row"><span>${t('cart_shipping_label')}</span> <span style="color: var(--success-green); font-weight: 500;">${t('cart_shipping_free')}</span></div>
-                    <div class="summary-total"><span>${t('cart_total')}</span> <span>${finalTotal.toFixed(2)} €</span></div>
+                    <div class="summary-total"><span>${t('cart_total')}</span> <span id="cart-final-total">${formatEUR(totals.finalTotal)}</span></div>
                     <p style="font-size: 0.75rem; color: var(--text-muted); margin-bottom: 2rem; text-transform: uppercase; letter-spacing: 1px;"><i class="fas fa-lock" style="color: var(--success-green);" aria-hidden="true"></i> ${t('cart_encrypted')}</p>
-                    <button class="btn btn-primary" style="width: 100%;" onclick="simulateCheckout()">${t('cart_btn_checkout')} (${finalTotal.toFixed(2)} €)</button>
+                    <button class="btn btn-primary" style="width: 100%;" onclick="simulateCheckout()">${t('cart_btn_checkout')} (${formatEUR(totals.finalTotal)})</button>
                     <button class="btn btn-outline" style="width: 100%; margin-top: 1rem; border-color: rgba(255,255,255,0.1);" onclick="navigate('shop')">${t('cart_btn_continue')}</button>
                 </div>
             `;
